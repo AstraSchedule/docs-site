@@ -3,6 +3,7 @@ import { defineConfig } from '@rspress/core';
 import mermaid from 'rspress-plugin-mermaid';
 import { pluginGiscus } from 'rspress-plugin-giscus';
 import { pluginSitemap } from '@rspress/plugin-sitemap';
+import glossaryLinks from './plugins/glossary-links';
 
 export default defineConfig({
   root: path.join(__dirname, 'docs'),
@@ -19,7 +20,11 @@ export default defineConfig({
       },
     ],
   },
+  lang: 'zh',
   llms: true,
+  markdown: {
+    remarkPlugins: [[glossaryLinks, { dir: path.join(__dirname, 'docs', 'glossary') }]],
+  },
   plugins: [
     mermaid(),
     pluginGiscus({

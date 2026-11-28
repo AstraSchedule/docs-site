@@ -21,6 +21,11 @@
   },
   {
     "type": "file",
+    "name": "tomorrow-preview",
+    "label": "明日课表预览"
+  },
+  {
+    "type": "file",
     "name": "autorun",
     "label": "自动任务与调休"
   },
